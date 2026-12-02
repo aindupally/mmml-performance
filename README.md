@@ -68,4 +68,4 @@ To prepare data from STL files, `stl2image.py` reads STL files from `data/ch10k/
 
 ## Paper
 
-Abhishek Indupally and Satchit Ramnath, “Developing Multi-Modal Machine Learning Model for Predicting Performance of Automotive Hood Frames,” *Proceedings of the ASME 2025 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC/CIE2025)*, DETC2025-168841, August 17–20, 2025, Anaheim, California. See the [manuscript source](manuscript.tex).
+Abhishek Indupally and Satchit Ramnath, “[Developing Multi-Modal Machine Learning Model for Predicting Performance of Automotive Hood Frames](https://arxiv.org/abs/2508.20358),” *Proceedings of the ASME 2025 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC/CIE2025)*, DETC2025-168841, August 17–20, 2025, Anaheim, California. [arXiv:2508.20358 PDF](https://arxiv.org/pdf/2508.20358); see also the [manuscript source](manuscript.tex).
